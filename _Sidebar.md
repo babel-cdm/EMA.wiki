@@ -14,4 +14,4 @@
    * [View Model declaration](https://github.com/babel-cdm/EMA/wiki/EMA#ema-view-model-declaration) 
    * [Navigator declaration](https://github.com/babel-cdm/EMA/wiki/EMA#ema-navigator-declaration) 
    * [State declaration](https://github.com/babel-cdm/EMA/wiki/EMA#ema-state-declaration)
-   * [Dependency injection declaration](https://github.com/babel-cdm/EMA/wiki/EMA#ema-dependency-injection-declaration)
+   * [Dependency injection declaration](https://github.com/babel-cdm/EMA/wiki/EMA#dependency-injection-declaration)
