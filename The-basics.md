@@ -68,8 +68,7 @@ EmaNavigator<LoginNavigator.Navigation> {
     }
 }
 ~~~
-
-![EMA navigator](EmaNavigator.png)  
+![EMA navigator](https://github.com/babel-cdm/EMA/blob/develop/documentation/EmaNavigator.png)  
 
 It has support for the following features:
 
@@ -207,7 +206,7 @@ These are the main features of ***EmaViewModel***:
 		> * **The *ViewModel* notify the view**
 		> * **<mark>INFINITE LOOP !!</mark>**
 		>	 	
-		> ![EMA navigator](EmaInfiniteLoop.png) 
+		> ![EMA navigator](https://github.com/babel-cdm/EMA/blob/develop/documentation/EmaInfiniteLoop.png) 
 	
 	-  **Set LOADING state for the view:**
 		
@@ -235,7 +234,11 @@ These are the main features of ***EmaViewModel***:
 	
 	**States Flow**
 
-	![EMA states](EmaStates.png)
+	![EMA states](https://github.com/babel-cdm/EMA/blob/develop/documentation/EmaStates.png)
+
+
+
+)
 
 * **Send single events:**
 
