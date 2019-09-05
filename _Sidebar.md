@@ -19,3 +19,6 @@
    * [Divide in modules](https://github.com/babel-cdm/EMA/wiki/3.-Architeture-recommendations#divide-the-app-in-android-modules)
    * [Create Base Classes](https://github.com/babel-cdm/EMA/wiki/3.-Architeture-recommendations#create-base-classes)
    * [Naming conventions](https://github.com/babel-cdm/EMA/wiki/3.-Architeture-recommendations#naming-conventions)
+   * [Use styles](https://github.com/babel-cdm/EMA/wiki/3.-Architeture-recommendations#use-styles)
+   * [Create dimension only when needed](https://github.com/babel-cdm/EMA/wiki/3.-Architeture-recommendations#create-dimens-only-when-needed)
+   * [Repositories inside Use Cases](https://github.com/babel-cdm/EMA/wiki/3.-Architeture-recommendations#repositories-must-be-only-accessed-inside-an-usecase)
