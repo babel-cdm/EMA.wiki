@@ -15,3 +15,7 @@
    * [Navigator declaration](https://github.com/babel-cdm/EMA/wiki/EMA#ema-navigator-declaration) 
    * [State declaration](https://github.com/babel-cdm/EMA/wiki/EMA#ema-state-declaration)
    * [Dependency injection declaration](https://github.com/babel-cdm/EMA/wiki/EMA#dependency-injection-declaration)
+3. [Architecture recommendations](https://github.com/babel-cdm/EMA/wiki/3.-Architeture-recommendations)
+   * [Divide in modules](https://github.com/babel-cdm/EMA/wiki/3.-Architeture-recommendations#divide-the-app-in-android-modules)
+   * [Create Base Classes](https://github.com/babel-cdm/EMA/wiki/3.-Architeture-recommendations#create-base-classes)
+   * [Naming conventions](https://github.com/babel-cdm/EMA/wiki/3.-Architeture-recommendations#naming-conventions)
