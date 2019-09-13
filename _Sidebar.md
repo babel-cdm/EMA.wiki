@@ -4,6 +4,7 @@
    * [Use Cases](https://github.com/babel-cdm/EMA/wiki/EMA#ema-use-cases) 
    * [View Model](https://github.com/babel-cdm/EMA/wiki/EMA#ema-view_model) 
    * [States Flow](https://github.com/babel-cdm/EMA/blob/develop/documentation/EmaStates.png)
+   * [EMA Lifecycle](https://github.com/babel-cdm/EMA/blob/develop/documentation/EmaLifecycle.png)
    * [View Fragment](https://github.com/babel-cdm/EMA/wiki/EMA#ema-view-fragment) 
    * [View Activity](https://github.com/babel-cdm/EMA/wiki/EMA#ema-view-activity)  
 2. [Implementation](https://github.com/babel-cdm/EMA/wiki/EMA#implementation)
